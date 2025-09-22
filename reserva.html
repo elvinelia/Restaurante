@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reserva tu Mesa - Restaurante</title>
+    <link rel="stylesheet" href="reserva.css">
+    <script src="reserva.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body>
+    <section class="hero-section">
+        <div class="floating-elements">
+            <div class="floating-circle"></div>
+            <div class="floating-circle"></div>
+            <div class="floating-circle"></div>
+        </div>
+        
+        <div class="hero-content">
+            <h1 class="hero-title">Reserva tu Mesa</h1>
+            <p class="hero-subtitle">Asegura tu lugar en una experiencia gastronómica única</p>
+        </div>
+    </section>
+
+    <section class="content-section">
+        <div class="reservation-container">
+            <div class="reservation-form-container">
+                <div class="success-message" id="successMessage">
+                    ¡Reserva enviada exitosamente! Te contactaremos pronto para confirmar.
+                </div>
+                
+                <h2 class="form-title">Hacer Reserva</h2>
+                <p class="form-subtitle">Complete el formulario para reservar su mesa</p>
+                
+                <form id="reservationForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label class="form-label" for="nombre">Nombre completo</label>
+                            <input type="text" id="nombre" name="nombre" class="form-input" required>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="telefono">Teléfono</label>
+                            <input type="tel" id="telefono" name="telefono" class="form-input" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label" for="email">Email</label>
+                        <input type="email" id="email" name="email" class="form-input" required>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label class="form-label" for="fecha">Fecha</label>
+                            <input type="date" id="fecha" name="fecha" class="form-input" required>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="hora">Hora</label>
+                            <select id="hora" name="hora" class="form-select" required>
+                                <option value="">Seleccionar hora</option>
+                                <option value="12:00">12:00</option>
+                                <option value="12:30">12:30</option>
+                                <option value="13:00">13:00</option>
+                                <option value="13:30">13:30</option>
+                                <option value="14:00">14:00</option>
+                                <option value="14:30">14:30</option>
+                                <option value="19:00">19:00</option>
+                                <option value="19:30">19:30</option>
+                                <option value="20:00">20:00</option>
+                                <option value="20:30">20:30</option>
+                                <option value="21:00">21:00</option>
+                                <option value="21:30">21:30</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label class="form-label" for="personas">Número de personas</label>
+                            <select id="personas" name="personas" class="form-select" required>
+                                <option value="">Seleccionar</option>
+                                <option value="1">1 persona</option>
+                                <option value="2">2 personas</option>
+                                <option value="3">3 personas</option>
+                                <option value="4">4 personas</option>
+                                <option value="5">5 personas</option>
+                                <option value="6">6 personas</option>
+                                <option value="7">7 personas</option>
+                                <option value="8">8 personas</option>
+                                <option value="9+">9 o más personas</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="menu">Menú preferido</label>
+                            <select id="menu" name="menu" class="form-select">
+                                <option value="">Sin preferencia</option>
+                                <option value="ejecutivo">Menú Ejecutivo - $25.000</option>
+                                <option value="degustacion">Menú Degustación - $45.000</option>
+                                <option value="vegetariano">Menú Vegetariano - $20.000</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label" for="comentarios">Comentarios especiales</label>
+                        <textarea id="comentarios" name="comentarios" class="form-textarea" placeholder="Alergias, celebraciones, solicitudes especiales..."></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-button">Confirmar Reserva</button>
+                </form>
+            </div>
+
+            <div class="info-section">
+    <div class="info-card">
+        <div class="info-icon"><i class="fas fa-phone-alt"></i></div>
+        <h3 class="info-title">Contacto Directo</h3>
+        <p class="info-description">
+            Para reservas inmediatas o consultas especiales, llámanos al <strong>(123) 456-7890</strong> 
+            o escríbenos a <strong>reservas@restaurante.com</strong>
+        </p>
+    </div>
+
+    <div class="info-card">
+        <div class="info-icon"><i class="fas fa-clock"></i></div>
+        <h3 class="info-title">Horarios</h3>
+        <p class="info-description">
+            <strong>Almuerzo:</strong> 12:00 - 15:00<br>
+            <strong>Cena:</strong> 19:00 - 22:30<br>
+            <strong>Sábados y Domingos:</strong> 11:00 - 23:00
+        </p>
+    </div>
+
+    <div class="info-card">
+        <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
+        <h3 class="info-title">Ubicación</h3>
+        <p class="info-description">
+            Calle Principal 123, Centro de la Ciudad<br>
+            Estacionamiento disponible<br>
+            Fácil acceso en transporte público
+        </p>
+    </div>
+</div>
+
+
+                <div class="menu-preview">
+                    <h3 class="menu-title">Vista Previa de Precios</h3>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <span class="menu-item-name">Menú Ejecutivo</span>
+                            <span class="menu-item-price">$25.000</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="menu-item-name">Menú Degustación</span>
+                            <span class="menu-item-price">$45.000</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="menu-item-name">Menú Vegetariano</span>
+                            <span class="menu-item-price">$20.000</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+<a href="index.html" class="back-link golden">← Volver al Inicio</a>
+</body>
+</html>
